@@ -1,2 +1,7 @@
-# MATH_IT901---LY_IDAAI_G-Mathematics-for-Analytics-2026-27-
-This repository will primarily be used to conduct my mathematics python project
+• My Name & Student ID: Christopher Prendergast; L00205470
+• Module: Mathematics for Analytics (PGDip in Big Data Analytics & AI, ATU)
+• Project Choice: Project 1 – Least Squares Regression
+• Dataset Citation & Link: badminton.csv from https://data.scorenetwork.org/badminton/badminton_worldtour_2018-23.html
+• Progress Checklist: 
+- Dataset selection - 07/12/2026
+- Setting up project Github repository - 08/12/2026
