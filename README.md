@@ -1,5 +1,5 @@
-• My Name & Student ID: Christopher Prendergast; L00205470
-• Module: Mathematics for Analytics (PGDip in Big Data Analytics & AI, ATU)
+• My Name & Student ID: Christopher Prendergast; L00205470 /b
+• Module: Mathematics for Analytics (PGDip in Big Data Analytics & AI, ATU) /b
 • Project Choice: Project 1 – Least Squares Regression
 • Dataset Citation & Link: badminton.csv from https://data.scorenetwork.org/badminton/badminton_worldtour_2018-23.html
 • Progress Checklist: 
